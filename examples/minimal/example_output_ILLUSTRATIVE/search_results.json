@@ -20,8 +20,8 @@
         },
         {
           "id": "F0004",
-          "path": "drafts/催化报告_v1.md",
-          "library_path": "library/note/unknown-year/cu-zno-催化-co2-加氢报告/催化报告_v1.md",
+          "path": "drafts/report_v1.md",
+          "library_path": "library/note/unknown-year/cu-zno-催化-co2-加氢报告/report_v1.md",
           "score": 4.866,
           "matched_fields": [
             "meta.instrument"
@@ -50,8 +50,8 @@
         },
         {
           "id": "F0005",
-          "path": "drafts/催化报告_v2.md",
-          "library_path": "library/note/unknown-year/cu-zno-催化-co2-加氢报告/催化报告_v2.md",
+          "path": "drafts/report_v2.md",
+          "library_path": "library/note/unknown-year/cu-zno-催化-co2-加氢报告/report_v2.md",
           "score": 4.866,
           "matched_fields": [
             "meta.instrument"

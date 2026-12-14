@@ -7,7 +7,7 @@
       "chain": [
         {
           "id": "F0004",
-          "path": "drafts/催化报告_v1.md",
+          "path": "drafts/report_v1.md",
           "sha256": "3ee1332be3c3c9485dbe29aff3102ccd668e8f817ce5ed83c59e421a9fa504d7",
           "version_index": 1,
           "order_evidence": [
@@ -20,11 +20,11 @@
         },
         {
           "id": "F0005",
-          "path": "drafts/催化报告_v2.md",
+          "path": "drafts/report_v2.md",
           "sha256": "6a3be20423a3a7b468e7808b52b54f6f69fe92920933164a86d760d12a560040",
           "version_index": 2,
           "order_evidence": [
-            "note: notes:版本说明.txt line 1: 1. 催化报告_v2.md 替代 催化报告_v1.md（修正 Batch 5 转化率）",
+            "note: notes:version_notes.txt line 1: 1. report_v2.md 替代 report_v1.md（修正 Batch 5 转化率）",
             "version token 'v2'",
             "mtime 2026-12-14T10:58:28+08:00"
           ],
@@ -50,7 +50,7 @@
           "older": "F0004",
           "newer": "F0005",
           "kind": "note",
-          "evidence": "notes:版本说明.txt line 1: 1. 催化报告_v2.md 替代 催化报告_v1.md（修正 Batch 5 转化率）"
+          "evidence": "notes:version_notes.txt line 1: 1. report_v2.md 替代 report_v1.md（修正 Batch 5 转化率）"
         }
       ],
       "uncertain_order": false,
@@ -58,7 +58,7 @@
         {
           "a": "F0004",
           "b": "F0005",
-          "evidence": "normalized name key '催化报告|doc' (weak) "
+          "evidence": "normalized name key 'report|doc' (weak) "
         }
       ]
     },
@@ -109,16 +109,16 @@
     },
     {
       "family_id": "FAM004",
-      "name": "版本说明",
+      "name": "version-notes",
       "members": 1,
       "chain": [
         {
           "id": "F0002",
-          "path": "版本说明.txt",
-          "sha256": "2ed9328e9b697eaa43583aa9cb53877a6a35f5e7311a91b5b79ca868019eb819",
+          "path": "version_notes.txt",
+          "sha256": "648991bfa4f958a12ab8302d7d0dd85006d375316d08b87a17725e7925fb7ee8",
           "version_index": 1,
           "order_evidence": [
-            "mtime 2026-12-14T10:58:28+08:00"
+            "mtime 2026-12-14T12:52:47+08:00"
           ],
           "aliases_same_content": []
         }

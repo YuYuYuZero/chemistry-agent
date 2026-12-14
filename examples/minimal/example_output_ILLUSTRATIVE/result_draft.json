@@ -13,11 +13,11 @@
     {
       "sha256": "3ee1332be3c3c9485dbe29aff3102ccd668e8f817ce5ed83c59e421a9fa504d7",
       "canonical": "F0004",
-      "canonical_path": "drafts/催化报告_v1.md",
+      "canonical_path": "drafts/report_v1.md",
       "duplicates": [
         {
           "id": "F0003",
-          "path": "backup/催化报告 - 副本.md"
+          "path": "backup/report - copy.md"
         }
       ],
       "evidence": "identical sha256 (byte-identical content); names ignored",
@@ -32,12 +32,12 @@
       "chain": [
         {
           "id": "F0004",
-          "path": "drafts/催化报告_v1.md",
+          "path": "drafts/report_v1.md",
           "supersedes": null
         },
         {
           "id": "F0005",
-          "path": "drafts/催化报告_v2.md",
+          "path": "drafts/report_v2.md",
           "supersedes": "F0004"
         }
       ],
