@@ -1,0 +1,102 @@
+{
+  "note": "automatic retrieval evidence for case questions; the agent must read the hits and answer",
+  "results": [
+    {
+      "query": "Agilent 7890B GC 的原始数据是哪个文件?",
+      "hits": [
+        {
+          "id": "F0006",
+          "path": "raw/GC_run#3 (2024-05-02).csv",
+          "library_path": "library/table/2024/gc-run-3/GC_run#3_(2024-05-02).csv",
+          "score": 5.677,
+          "matched_fields": [
+            "alias",
+            "meta.instrument",
+            "name",
+            "path"
+          ],
+          "matched_lines": [],
+          "snippets": []
+        },
+        {
+          "id": "F0004",
+          "path": "drafts/催化报告_v1.md",
+          "library_path": "library/note/unknown-year/cu-zno-催化-co2-加氢报告/催化报告_v1.md",
+          "score": 4.866,
+          "matched_fields": [
+            "meta.instrument"
+          ],
+          "matched_lines": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "snippets": [
+            {
+              "line": 5,
+              "text": "Batch 1: Cu/ZnO catalyst, CO2 conversion 21 %, measured on Agilent 7890B GC."
+            },
+            {
+              "line": 6,
+              "text": "Batch 2: Cu/ZnO catalyst, CO2 conversion 22 %, measured on Agilent 7890B GC."
+            },
+            {
+              "line": 7,
+              "text": "Batch 3: Cu/ZnO catalyst, CO2 conversion 23 %, measured on Agilent 7890B GC."
+            }
+          ]
+        },
+        {
+          "id": "F0005",
+          "path": "drafts/催化报告_v2.md",
+          "library_path": "library/note/unknown-year/cu-zno-催化-co2-加氢报告/催化报告_v2.md",
+          "score": 4.866,
+          "matched_fields": [
+            "meta.instrument"
+          ],
+          "matched_lines": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "snippets": [
+            {
+              "line": 5,
+              "text": "Batch 1: Cu/ZnO catalyst, CO2 conversion 21 %, measured on Agilent 7890B GC."
+            },
+            {
+              "line": 6,
+              "text": "Batch 2: Cu/ZnO catalyst, CO2 conversion 22 %, measured on Agilent 7890B GC."
+            },
+            {
+              "line": 7,
+              "text": "Batch 3: Cu/ZnO catalyst, CO2 conversion 23 %, measured on Agilent 7890B GC."
+            }
+          ]
+        },
+        {
+          "id": "F0001",
+          "path": "register.csv",
+          "library_path": "library/table/unknown-year/register/register.csv",
+          "score": 4.055,
+          "matched_fields": [
+            "meta.instrument"
+          ],
+          "matched_lines": [
+            2
+          ],
+          "snippets": [
+            {
+              "line": 2,
+              "text": "GC_run#3 (2024-05-02).csv,2024,PRJ-2024001,Agilent 7890B,GC-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

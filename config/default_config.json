@@ -1,0 +1,30 @@
+{
+  "directory_template": "{data_type}/{year}/{family}",
+  "filename_template": "{stem}{ext}",
+  "exclude_names": [
+    "case.json",
+    "task.md",
+    "resources.yaml"
+  ],
+  "system_junk": [
+    ".DS_Store",
+    "Thumbs.db",
+    "desktop.ini",
+    "__MACOSX"
+  ],
+  "temp_prefixes": [
+    "~$",
+    ".~lock",
+    "._"
+  ],
+  "expand_archives": true,
+  "max_archive_depth": 2,
+  "max_extract_bytes": 2147483648,
+  "max_text_chars": 200000,
+  "near_dup_threshold": 0.85,
+  "family_link_threshold": 0.55,
+  "copy_versions": "all",
+  "retention": null,
+  "access_scope": null,
+  "make_zip": true
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "example-001",
+  "output_contract": [
+    "case_id",
+    "inventory",
+    "duplicates",
+    "version_chains",
+    "failures",
+    "answers"
+  ],
+  "questions": [
+    "Agilent 7890B GC 的原始数据是哪个文件?"
+  ]
+}

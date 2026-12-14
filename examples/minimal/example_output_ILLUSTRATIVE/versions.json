@@ -1,0 +1,133 @@
+{
+  "families": [
+    {
+      "family_id": "FAM001",
+      "name": "cu-zno-催化-co2-加氢报告",
+      "members": 2,
+      "chain": [
+        {
+          "id": "F0004",
+          "path": "drafts/催化报告_v1.md",
+          "sha256": "3ee1332be3c3c9485dbe29aff3102ccd668e8f817ce5ed83c59e421a9fa504d7",
+          "version_index": 1,
+          "order_evidence": [
+            "version token 'v1'",
+            "mtime 2026-12-14T10:58:28+08:00"
+          ],
+          "aliases_same_content": [
+            "F0003"
+          ]
+        },
+        {
+          "id": "F0005",
+          "path": "drafts/催化报告_v2.md",
+          "sha256": "6a3be20423a3a7b468e7808b52b54f6f69fe92920933164a86d760d12a560040",
+          "version_index": 2,
+          "order_evidence": [
+            "note: notes:版本说明.txt line 1: 1. 催化报告_v2.md 替代 催化报告_v1.md（修正 Batch 5 转化率）",
+            "version token 'v2'",
+            "mtime 2026-12-14T10:58:28+08:00"
+          ],
+          "aliases_same_content": [],
+          "supersedes": "F0004",
+          "diff": {
+            "size_delta": 23,
+            "text_similarity": 0.955,
+            "lines_added": 2,
+            "lines_removed": 1,
+            "sample": [
+              "- Batch 5: Cu/ZnO catalyst, CO2 conversion 25 %, measured on Agilent 7890B GC.",
+              "+ Batch 5: Cu/ZnO catalyst, CO2 conversion 26 %, measured on Agilent 7890B GC.",
+              "+ Added: error analysis."
+            ]
+          }
+        }
+      ],
+      "latest": "F0005",
+      "order_rule": "override > version-note statements > un-numbered final/published last > explicit version number > stage word (draft<submitted<revised<accepted<final<published) > date in name > mtime",
+      "constraints_used": [
+        {
+          "older": "F0004",
+          "newer": "F0005",
+          "kind": "note",
+          "evidence": "notes:版本说明.txt line 1: 1. 催化报告_v2.md 替代 催化报告_v1.md（修正 Batch 5 转化率）"
+        }
+      ],
+      "uncertain_order": false,
+      "links": [
+        {
+          "a": "F0004",
+          "b": "F0005",
+          "evidence": "normalized name key '催化报告|doc' (weak) "
+        }
+      ]
+    },
+    {
+      "family_id": "FAM002",
+      "name": "gc-run-3",
+      "members": 1,
+      "chain": [
+        {
+          "id": "F0006",
+          "path": "raw/GC_run#3 (2024-05-02).csv",
+          "sha256": "59771aeb12425008ecc545516819e1110f9834760429940589cff3282e8beda8",
+          "version_index": 1,
+          "order_evidence": [
+            "date in name 2024-05-02",
+            "mtime 2026-12-14T10:58:28+08:00"
+          ],
+          "aliases_same_content": []
+        }
+      ],
+      "latest": "F0006",
+      "order_rule": "override > version-note statements > un-numbered final/published last > explicit version number > stage word (draft<submitted<revised<accepted<final<published) > date in name > mtime",
+      "constraints_used": [],
+      "uncertain_order": false,
+      "links": []
+    },
+    {
+      "family_id": "FAM003",
+      "name": "register",
+      "members": 1,
+      "chain": [
+        {
+          "id": "F0001",
+          "path": "register.csv",
+          "sha256": "ee1271763935da1636f1e4aa8050765d57ec86df58753ecf4eb0772a445a341c",
+          "version_index": 1,
+          "order_evidence": [
+            "mtime 2026-12-14T10:58:28+08:00"
+          ],
+          "aliases_same_content": []
+        }
+      ],
+      "latest": "F0001",
+      "order_rule": "override > version-note statements > un-numbered final/published last > explicit version number > stage word (draft<submitted<revised<accepted<final<published) > date in name > mtime",
+      "constraints_used": [],
+      "uncertain_order": false,
+      "links": []
+    },
+    {
+      "family_id": "FAM004",
+      "name": "版本说明",
+      "members": 1,
+      "chain": [
+        {
+          "id": "F0002",
+          "path": "版本说明.txt",
+          "sha256": "2ed9328e9b697eaa43583aa9cb53877a6a35f5e7311a91b5b79ca868019eb819",
+          "version_index": 1,
+          "order_evidence": [
+            "mtime 2026-12-14T10:58:28+08:00"
+          ],
+          "aliases_same_content": []
+        }
+      ],
+      "latest": "F0002",
+      "order_rule": "override > version-note statements > un-numbered final/published last > explicit version number > stage word (draft<submitted<revised<accepted<final<published) > date in name > mtime",
+      "constraints_used": [],
+      "uncertain_order": false,
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "case_id": "example-001",
+  "inventory": {
+    "files_seen": 6,
+    "status_counts": {
+      "archived": 5,
+      "deduplicated": 1
+    },
+    "unique_contents": 5,
+    "manifest": "manifest.json"
+  },
+  "duplicates": [
+    {
+      "sha256": "3ee1332be3c3c9485dbe29aff3102ccd668e8f817ce5ed83c59e421a9fa504d7",
+      "canonical": "F0004",
+      "canonical_path": "drafts/催化报告_v1.md",
+      "duplicates": [
+        {
+          "id": "F0003",
+          "path": "backup/催化报告 - 副本.md"
+        }
+      ],
+      "evidence": "identical sha256 (byte-identical content); names ignored",
+      "rule": "canonical = earliest mtime among non-archive sources, then shortest path"
+    }
+  ],
+  "version_chains": [
+    {
+      "family_id": "FAM001",
+      "name": "cu-zno-催化-co2-加氢报告",
+      "latest": "F0005",
+      "chain": [
+        {
+          "id": "F0004",
+          "path": "drafts/催化报告_v1.md",
+          "supersedes": null
+        },
+        {
+          "id": "F0005",
+          "path": "drafts/催化报告_v2.md",
+          "supersedes": "F0004"
+        }
+      ],
+      "uncertain_order": false
+    }
+  ],
+  "failures": [],
+  "answers": "TODO_AGENT: fill from evidence (see manifest/versions/search_results)",
+  "status": "partial_needs_agent_review",
+  "artifacts": {
+    "manifest": "manifest.json",
+    "manifest_csv": "manifest.csv",
+    "versions": "versions.json",
+    "duplicates": "duplicates.json",
+    "conflicts": "conflicts.json",
+    "failures": "failures.json",
+    "operations_log": "operations.jsonl",
+    "checksums": "checksums.sha256",
+    "tree": "tree.txt",
+    "handover": "HANDOVER.md",
+    "search_index": "search_index.json",
+    "search_results": "search_results.json",
+    "archive": "archive/archive_example-001.zip",
+    "recovery_plan": "recovery_plan.json",
+    "agent_review": "agent_review.md"
+  },
+  "uncertainty": [
+    "0 metadata conflicts resolved by source priority, see conflicts.json"
+  ],
+  "_draft_note": "Machine draft from archivist.py; the agent must review every field against task.md, replace TODO_AGENT values, remove this note and save as result.json."
+}
